@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:46:15.167Z",
-  "execution_duration_ms": 3005,
+  "generated_at": "2026-12-12T17:28:46.114Z",
+  "execution_duration_ms": 3441,
   "collectors": [
     {
       "collector_id": "c_pd_datacenters_01",
@@ -18,8 +18,8 @@
       "name": "Residential Electricity Tariffs",
       "target_source": "globalpetrolprices.com / findenergy.com",
       "status": "HEALTHY",
-      "total_records": 3362,
-      "valid_records": 3361,
+      "total_records": 3372,
+      "valid_records": 3371,
       "anomalies_count": 1,
       "freshness_status": "FRESH (Updated today)",
       "schedule": "Daily / Weekly"
