@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:04:27.312Z",
-  "execution_duration_ms": 6225,
+  "generated_at": "2026-12-15T22:18:15.094Z",
+  "execution_duration_ms": 3304,
   "collectors": [
     {
       "collector_id": "c_pd_datacenters_01",
